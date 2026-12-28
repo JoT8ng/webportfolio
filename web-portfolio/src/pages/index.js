@@ -12,6 +12,7 @@ import { useTheme } from '../context/ThemeProvider'
 import proimg3 from '../media/movies-preview.png'
 import proimg4 from '../media/SnakeGameplay.png'
 import proimg5 from '../media/WhaleGameplay.png'
+import Sidebar from '@/components/sidebar';
 
 
 const Home = () => {
@@ -20,39 +21,24 @@ const Home = () => {
 
     return (
         <Layout>
-            <div>
-                <section className={`flex p-20 ${isDarkMode ? 'circular-gradient-dark' : 'circular-gradient-light'}`}>
-                    <div className='flex flex-col justify-center center-content'>
-                        <h1 className='font-sans font-normal lg:text-4xl pb-3 md:text-2xl sm:text-lg text-black dark:text-white'>Hi,</h1>
-                        <h1 className='font-sans font-normal lg:text-4xl pb-3 md:text-2xl sm:text-lg text-black dark:text-white'>
-                            I&#39;m <span className='text-gradient bg-clip-text text-transparent font-bold'>Jocelyn Tang</span>, a GIS Data Analyst
+            <div className={`flex flex-col md:flex-row min-h-screen ${isDarkMode ? 'background-dark' : 'background-light'}`}>
+                <section className={`flex p-10 py-10 gap-3 justify-between w-full md:w-64 md:shrink-0 ${isDarkMode ? 'background-dark' : 'background-light'}`}>
+                    <div className='flex flex-col'>
+                        <h1 className='font-sans font-normal pb-2 lg:text-xl md:text-xl sm:text-md text-black dark:text-white'>
+                            I&#39;m <span className='text-gradient bg-clip-text text-transparent font-bold'>Jocelyn Tang</span>
                         </h1>
-                        <p className='font-mono lg:text-base py-3 md:text-sm sm:text-xs text-black dark:text-white'>
-                            GIS Data Analyst and Web Developer bridging spatial and digital worlds. Passionate about software development for AEC & climate solutions.
+                        <h1 className='font-sans font-normal pb-5 lg:text-base md:text-sm sm:text-xs text-black dark:text-white'>
+                            GIS Data Analyst and Web Developer
+                        </h1>
+                        <p className='font-sans lg:text-base md:text-sm sm:text-xs text-black dark:text-white'>
+                            Passionate about software development for AEC & climate solutions.
                         </p>
-                        <Link href='/about' className='font-roboto-bold font-bold lg:text-lg py-3 text-black dark:text-white hover:text-gradient md:text-sm sm:text-xs'>About me</Link>
                         <div className='flex gap-4'>
-                            <Link href='https://github.com/JoT8ng/'>
-                                <BsGithub className='w-5 h-5 text-black dark:text-white' />
-                            </Link>
-                            <Link href='https://www.linkedin.com/in/jocelyntang/'>
-                                <BsLinkedin className='w-5 h-5 text-black dark:text-white hover:text-salmon-100' />
-                            </Link>
-                        </div>
-                    </div>
-                    <div className='flex-row hover:opacity-80'>
-                        <div className="hidden sm:block">
-                            <button onClick={toggleTheme}>
-                                {isDarkMode ?
-                                    <Image src={GroupDark} alt='homepage dark background graphic' />
-                                    :
-                                    <Image src={group1} alt='homepage background graphic' />
-                                }
-                            </button>
+                            <Sidebar />
                         </div>
                     </div>
                 </section>
-                <section className='grid bg-gray-light dark:bg-gray-dark p-10 xs:grid-cols-1 lg:grid-cols-2 gap-8 content-center justify-items-center'>
+                <section className='grid bg-gray-light dark:bg-gray-dark p-10 xs:grid-cols-1 lg:grid-cols-2 gap-8 content-center justify-items-center rounded-3xl'>
                     {data.Projects.map(project => (
                         <div key={`${project.name}1`} className='relative overflow-hidden'>
                             <div key={`${project.name}2`} className='relative aspect-w-16 aspect-h-9'>
