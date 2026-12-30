@@ -2,6 +2,18 @@
     "Projects": [
         {
             "id": 1,
+            "internal": "https://github.com/JoT8ng/zoning-extraction-pipelines",
+            "name": "Zoning Extraction Pipelines",
+            "thumbnail": "proimg6",
+            "link": "https://github.com/JoT8ng/zoning-extraction-pipelines",
+            "github": "https://github.com/JoT8ng/zoning-extraction-pipelines",
+            "categories": [
+                "AI & NLP"
+            ],
+            "description": "This repository contains multiple approaches and experiments to extract zoning data/information from unstructured text by-law PDFS. The aim for these tools is to automate zoning data extraction for GIS workflows. The projects and experiments in this repository also aim to evaluate the accuracy of different AI models and architectures in extracting information from zoning by-laws with data context lengths matched to model capabilities. The projects in this repository are exploratory, investigative, and aims to learn different Python libraries, workflows, and to use the Hugging Face Transformers Library."
+        },
+        {
+            "id": 2,
             "internal": "/projects/movies-wrapped",
             "name": "Movies-Wrapped",
             "thumbnail": "proimg3",
@@ -13,7 +25,7 @@
             "description": "A non-commercial app that allows users to keep track of movies and shows they watched. Users can generate yearly and monthly summaries. This product uses the TMDB API but is not endorsed or certified by TMDB."
         },
         {
-            "id": 2,
+            "id": 3,
             "internal": "/projects/hydrodams",
             "name": "International Rivers - Hydropower Dams in Sub-Saharan Africa",
             "thumbnail": "proimg1",
@@ -26,7 +38,33 @@
             "description": "The Sub-saharan African Hydropower Dams Map is a collaborative project, mapping prospective and existing dams across the region. It details financial, environmental and social consequences of the projects."
         },
         {
-            "id": 3,
+            "id": 4,
+            "internal": "https://github.com/JoT8ng/geocoding-api-pipeline/blob/main/google_geocode.py",
+            "name": "Google Geocoding API Pipeline",
+            "thumbnail": "proimg8",
+            "link": "https://github.com/JoT8ng/geocoding-api-pipeline",
+            "github": "https://github.com/JoT8ng/geocoding-api-pipeline",
+            "categories": [
+                "GIS & Mapping",
+                "Data Engineering & Automation"
+            ],
+            "description": "A simple Python script that uses the Google Geocoding API to geocode addresses into latitude and longitude for GIS workflows. Outputs geocoded addresses into a CSV file."
+        },
+        {
+            "id": 5,
+            "internal": "https://github.com/JoT8ng/arcpy-automation/blob/main/audit_cleanup.ipynb",
+            "name": "ArcPy Automation Scripts",
+            "thumbnail": "proimg7",
+            "link": "https://github.com/JoT8ng/arcpy-automation",
+            "github": "https://github.com/JoT8ng/arcpy-automation",
+            "categories": [
+                "GIS & Mapping",
+                "Data Engineering & Automation"
+            ],
+            "description": "Python scripts using ArcGIS's API for Python and ArcPy to automate GIS workflows."
+        },
+        {
+            "id": 6,
             "internal": "/projects/epdata",
             "name": "EPData.",
             "thumbnail": "proimg2",
@@ -39,7 +77,7 @@
             "description": "EPData. is a free web tool that allows architects and other construction professionals to track and visualize embodied carbon emissions of various construction material options. There is increasing demand in the construction industry to source sustainable materials, calculate embodied carbon emissions, and conduct whole life cycle analysis of buildings. EPDs have emerged as one of the most popular ways to measure the carbon footprint and global warming potential of building materials. EPD stands for Environmental Product Declaration. An EPD is a formal document that contains information about the environmental impact and performance of a product. Product manufacturers have increasingly used and produced EPDs because they conform to international standards and are used to demonstrate compliance."
         },
         {
-            "id": 4,
+            "id": 7,
             "internal": "/projects/nile-dams",
             "name": "Dams on the Nile- A Narrative of Ecocide",
             "thumbnail": "gisimg1",
@@ -49,7 +87,7 @@
             "description": "Control of the Nile river is highly strategic where dam building is fraught with geo-political tensions as water is an extremely precious commodity. The project advocates for the rights of the Nile by claiming that current planning and construction of the Grand Ethiopian Renaissance dam (GERD), which is the next mega infrastructure to be built, is an act of Ecocide."
         },
         {
-            "id": 5,
+            "id": 8,
             "internal": "/projects/inga",
             "name": "Inga River Mapping Project",
             "thumbnail": "gisimg2",
@@ -59,7 +97,7 @@
             "description": "International Rivers Africa approached me to help advocate against the Inga 3 Dam in the Democratic Republic of Congo (DRC). Research, spatial analysis, and visualization work into the negative environmental and socio-economic impacts the dam will have in the region are conducted alongside a women’s rights NGO, FESO. This work is done in tandem with on site fieldwork with communities affected by the dam."
         },
         {
-            "id": 6,
+            "id": 9,
             "internal": "/projects/steppe",
             "name": "Grain by Grain - Steppe Intensification",
             "thumbnail": "gisimg3",
@@ -69,7 +107,7 @@
             "description": "A research project that investigates the spaces of the Russian steppe. The agricultural industry in Russia aims to sustain a large population as Putin seeks to make the country one of the largest agricultural producers in the world with ideas of geopolitical expansion. This results in intensive chemical fertilizer and irrigation use, exhausting the soil and increasing fossil fuel consumption. Vast monocultures of crops contribute to biodiversity loss and lack of resilience to climate change."
         },
         {
-            "id": 7,
+            "id": 10,
             "internal": "/projects/van-deforest",
             "name": "Old-Growth Deforestation - Vancouver Island",
             "thumbnail": "gisimg4",
@@ -79,7 +117,7 @@
             "description": "GIS remote sensing supervised and unsupervised classification analysis, tracking deforestation on Vancouver Island's old-growth forests."
         },
         {
-            "id": 8,
+            "id": 11,
             "internal": "https://snake-game-ten-black.vercel.app",
             "name": "JavaScript Snake Game!",
             "thumbnail": "proimg4",
@@ -92,7 +130,7 @@
             "description": "A simple JavaScript snake game. Created while attending MLH Global Hack Week Games 2024. In singleplayer mode use the 'W' 'A' 'S' 'D' keys on the keyboard to control the player/blue snake to eat food (orange square). The more food you eat without dying the higher your score. You will die if you hit the enemy snake or you hit yourself. In multiplayer mode another player can use the arrow keys on the keyboard to control the enemy snake to attack the blue snake."
         },
         {
-            "id": 9,
+            "id": 12,
             "internal": "https://vimeo.com/manage/videos/922357455",
             "name": "Pygame Feed Mushy the Whale",
             "thumbnail": "proimg5",
