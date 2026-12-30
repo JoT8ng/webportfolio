@@ -33,7 +33,7 @@ const About = () => {
                             proficiency, team collaboration, synthesizing complex information, critical thinking, and communication and 
                             presentation skills.
                         </p>
-                        <p className='font-sans text-sm text-black dark:text-white pb-3 text-justify pb-8'>
+                        <p className='font-sans text-sm text-black dark:text-white text-justify pb-8'>
                             I am committed to continuous learning and mastering new technologies to develop innovative solutions. I am 
                             excited about the opportunity to bring my unique blend of GIS, architecture, and software development skills.
                         </p>
