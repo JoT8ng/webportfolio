@@ -25,7 +25,7 @@ const Navbar = () => {
                     <Link href='/projects' className='active font-sans font-normal text-sm text-black dark:text-white hover:text-gradient'>Projects</Link>
                 </li>
                 <li>
-                    <Link href='/gisprojects' className='active font-sans font-normal text-sm text-black dark:text-white hover:text-gradient'>GIS Projects</Link>
+                    <Link href='/blogs' className='active font-sans font-normal text-sm text-black dark:text-white hover:text-gradient'>Blogs</Link>
                 </li>
                 <li>
                     <Link href='/about' className='active font-sans font-normal text-sm text-black dark:text-white hover:text-gradient'>About</Link>
@@ -69,7 +69,7 @@ const Navbar = () => {
                             <Link href='/projects' className={`font-sans font-normal text-sm text-black dark:text-white hover:text-gradient ${router.pathname === '/' ? 'text-gradient' : ''}`}>Projects</Link>
                         </li>
                         <li>
-                            <Link href='/gisprojects' className={`font-sans font-normal text-sm text-black dark:text-white hover:text-gradient ${router.pathname === '/gisprojects' ? 'text-gradient' : ''}`}>GIS Projects</Link>
+                            <Link href='/blogs' className={`font-sans font-normal text-sm text-black dark:text-white hover:text-gradient ${router.pathname === '/blogs' ? 'text-gradient' : ''}`}>Blogs</Link>
                         </li>
                         <li>
                             <Link href='/about' className={`${router.pathname === '/about' ? 'text-gradient' : ''} font-sans font-normal text-sm text-black dark:text-white hover:text-gradient`}>About</Link>

@@ -21,7 +21,7 @@ const Niledams = () => {
     return (
         <Layout>
             <div>
-                <Template info={data.GISProjects[0]} />
+                <Template info={data.Projects[3]} />
                 <div className='bg-gray-light dark:bg-gray-dark pb-20 px-20 flex justify-items-center gap-8'>
                     <div className='group flex-col overflow-hidden shadow-md bg-green-light flex justify-start p-8'>
                         <p className='font-sans font-bold text-sm text-black group-hover:text-salmon-100 pb-3'>Software Used:</p>
