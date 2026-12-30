@@ -32,6 +32,7 @@ module.exports = {
       'green': '#E1ECC2',
       'green-light': '#E1EBC1',
       'gray-dark': '#151515',
+      'gray-mid': '#211E1D',
       'gray-light': '#F2F2F2',
       'gray': {
         100: '#ADADAD',

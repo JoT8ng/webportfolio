@@ -7,7 +7,7 @@ const MoviesWrapped = () => {
     return (
         <Layout>
             <div>
-                <Template info={data.Projects[2]} />
+                <Template info={data.Projects[0]} />
                 <div className='flex-col mx-auto w-full bg-gray-light dark:bg-gray-dark px-20 pb-10'>
                     <li className='text-black dark:text-white font-mono text-xs'>
                         Developing a full-stack application using ReactJS as the frontend and an Express.js backend with Mongo 

@@ -1,0 +1,44 @@
+{
+    "Blogs": [
+        {
+            "id": 1,
+            "title": "Part 1: Can AI Extract Planning Data from Zoning By-laws Accurately?",
+            "date": "2026-04-14",
+            "category": "AI & NLP",
+            "link": "https://resources.esri.ca/news-and-updates/part-1-can-ai-extract-planning-data-from-zoning-by-laws-accurately",
+            "description": "Can AI really extract planning data from zoning by-laws accurately? In part 1 of this series, Jocelyn Tang explores the AI concepts, model types, and trade-offs that matter when working with legal planning text."
+        },
+        {
+            "id": 2,
+            "title": "Part 2: Can AI Extract Planning Data from Zoning By-laws Accurately?",
+            "date": "2026-06-30",
+            "category": "AI & NLP",
+            "link": "https://resources.esri.ca/news-and-updates/part-2-can-ai-extract-planning-data-from-zoning-by-laws-accurately",
+            "description": "Part 2 of this series evaluates how accurately AI models can extract planning data from zoning by-laws. Using DistilBERT and RoBERTa question answering models, we compare Exact Match and F1 Score results, explore evaluation methods, and discuss the challenges of using AI for legal and planning applications."
+        },
+        {
+            "id": 3,
+            "title": "Part 3: Can AI Extract Planning Data from Zoning By-laws Accurately?",
+            "date": "2026-11-03",
+            "category": "AI & NLP",
+            "link": "https://resources.esri.ca/news-and-updates/part-3-can-ai-extract-planning-data-from-zoning-by-laws-accurately",
+            "description": "In the final part of this three-part series, Jocelyn Tang explores whether fine-tuning a question-answering model with zoning by-law data can improve accuracy, and where human judgment is still essential."
+        },
+        {
+            "id": 4,
+            "title": "Data Driven Cities: The importance of digitizing planning data for future growth",
+            "date": "2025-07-08",
+            "category": "GIS and Urban Planning",
+            "link": "https://www.ratio.city/blog/digitizing-planning-data",
+            "description": "Urban planning is data-heavy and scattered data makes it harder to build smarter, faster cities. Learn how digitizing spatial planning data can unlock automation, improve collaboration, and help you stay ahead of growth challenges."
+        },
+        {
+            "id": 5,
+            "title": "How big is AI’s impact on the urban planning industry?",
+            "date": "2025-04-01",
+            "category": "GIS and Urban Planning",
+            "link": "https://www.ratio.city/blog/ais-impact-on-the-urban-planning-industry",
+            "description": "While AI offers powerful tools for urban planning, its implementation comes with challenges—especially around data integrity and ethics. Generative AI models rely on vast datasets to produce content, but if the data is biased or inaccurate, the output will reflect those flaws. Transparency in AI training data is crucial to ensuring fairness and accountability. Privacy is another concern: Who owns the data entered into AI models? Will sensitive information remain confidential, or could it be used to train future AI outputs? Additionally, the computational power required for AI models has a significant environmental impact, raising questions about sustainability. Urban planners must strike a balance—leveraging AI’s efficiencies while maintaining human oversight to ensure responsible, ethical, and transparent adoption of this technology."
+        }
+    ]
+}

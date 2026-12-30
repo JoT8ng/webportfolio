@@ -46,6 +46,24 @@
     }
 }
 
+@layer utilities {
+    .bg-text-gradient {
+        background: linear-gradient(
+            0deg,
+            rgba(255,96,98,1) 0%,
+            rgba(255,152,102,1) 100%
+        );
+    }
+
+    .hover\:bg-text-gradient:hover {
+        background: linear-gradient(
+            0deg,
+            rgba(255,96,98,1) 0%,
+            rgba(255,152,102,1) 100%
+        );
+    }
+}
+
 @layer utilities{
     .rectangle {
         aspect-ratio: 16/9;

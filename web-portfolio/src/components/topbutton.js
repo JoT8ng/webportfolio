@@ -26,7 +26,7 @@ function TopButton() {
     return (
         <div>
         {topButton && (
-            <button onClick={scrollUp} className='fixed bottom-16 right-10'>
+            <button onClick={scrollUp} className='fixed bottom-16 right-10 z-50'>
                 <Image src={TopButtonIcon} alt='topbutton' className='w-10 h-10' />
             </button>
         )}
