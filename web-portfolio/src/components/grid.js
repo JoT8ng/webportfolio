@@ -4,11 +4,13 @@ import data from '../data/data'
 import Image from 'next/image'
 import proimg1 from '../media/hydrodamsapp.jpg'
 import proimg2 from '../media/epdata-thumbnail.png'
-import proimg6 from '../media/Placeholder.png'
 import group1 from '../media/GroupLight.png'
 import proimg3 from '../media/movies-preview.png'
 import proimg4 from '../media/SnakeGameplay.png'
 import proimg5 from '../media/WhaleGameplay.png'
+import proimg6 from '../media/zoningnlp-preview.png'
+import proimg7 from '../media/arcpy-preview.png'
+import proimg8 from '../media/googeocode-preview.png'
 import gisimg2 from '../media/Inga3DamMap_LargeWHITE-01.jpg'
 import gisimg3 from '../media/JocelynTang_Sample.jpg'
 import gisimg4 from '../media/vandeforest-preview.jpg'
@@ -24,7 +26,7 @@ const categories = [
 ]
 
 const ProjectGrid = () => {
-    const projectImage = { proimg1, proimg2, group1, proimg3, proimg4, proimg5, proimg6, gisimg1, gisimg2, gisimg3, gisimg4 }
+    const projectImage = { proimg1, proimg2, group1, proimg3, proimg4, proimg5, proimg6, proimg7, proimg8, gisimg1, gisimg2, gisimg3, gisimg4 }
 
     const [activeCategory, setActiveCategory] = useState("All")
 

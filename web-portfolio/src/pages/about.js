@@ -6,13 +6,13 @@ import profile from '../media/profile.jpg'
 const About = () => {
     return (
         <Layout>
-            <div className='bg-gray-light dark:bg-gray-dark p-20 justify-between gap-8 md:h-screen'>
+            <div className='bg-gray-light dark:bg-gray-dark p-20 justify-between gap-8'>
                 <div className='md:flex'>
                     <div>
                         <Image src={profile} alt='profile' className='w-[800px]' />
                     </div>
                     <div className='md:pl-8'>
-                        <h1 className='font-sans font-bold text-black dark:text-white text-3xl pb-8'>About Me</h1>
+                        <h1 className='font-sans font-bold text-black dark:text-white text-3xl pb-8 pt-8'>About Me</h1>
                         <p className='font-sans text-sm text-black dark:text-white pb-3 text-justify'>
                             Hi! I&#39;m Jocelyn, a GIS Data Analyst at Ratio.City a division of Esri Canada with a background from architecture.
                         </p>
@@ -33,9 +33,27 @@ const About = () => {
                             proficiency, team collaboration, synthesizing complex information, critical thinking, and communication and 
                             presentation skills.
                         </p>
-                        <p className='font-sans text-sm text-black dark:text-white pb-3 text-justify'>
+                        <p className='font-sans text-sm text-black dark:text-white text-justify pb-8'>
                             I am committed to continuous learning and mastering new technologies to develop innovative solutions. I am 
                             excited about the opportunity to bring my unique blend of GIS, architecture, and software development skills.
+                        </p>
+                        <h1 className='font-sans font-bold text-black dark:text-white text-3xl pb-8'>Skills</h1>
+                        <h2 className='font-sans font-bold text-black dark:text-white text-2xl pb-3'>Programming Languages</h2>
+                        <p className='font-sans text-sm text-black dark:text-white pb-3 text-justify'>
+                            Python, JavaScript, TypeScript, Java, HTML5, CSS3, React, SQL, R, Arcade, ArcPy, ArcGIS API for Python
+                        </p>
+                        <h2 className='font-sans font-bold text-black dark:text-white text-2xl pb-3'>GIS Tech</h2>
+                        <p className='font-sans text-sm text-black dark:text-white pb-3 text-justify'>
+                            ArcGIS Pro, QGIS, ArcGIS Online, ArcGIS Experience Builder, ArcGIS Dashboards, ArcGIS StoryMaps, Survey123, Adobe Illustrator, Adobe Photoshop, Adobe InDesign
+                        </p>
+                        <h2 className='font-sans font-bold text-black dark:text-white text-2xl pb-3'>General Tech</h2>
+                        <p className='font-sans text-sm text-black dark:text-white pb-3 text-justify'>
+                            Flask, React, NextJS, Tailwind, Express, NodeJS, MongoDB, PostGresSQL, SQLAlchemy, Jest, Cypress, Redux, Springboot, Web Protege
+                            Powershell, Ubuntu
+                        </p>
+                        <h2 className='font-sans font-bold text-black dark:text-white text-2xl pb-3'>Tech Tools</h2>
+                        <p className='font-sans text-sm text-black dark:text-white pb-3 text-justify'>
+                            Figma, Git, Postman, Tableau
                         </p>
                     </div>
                 </div>

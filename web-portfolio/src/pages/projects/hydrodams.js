@@ -7,7 +7,7 @@ const Hydrodams = () => {
     return (
         <Layout>
             <div>
-                <Template info={data.Projects[1]} />
+                <Template info={data.Projects[2]} />
                 <div className='flex-col mx-auto w-full bg-gray-light dark:bg-gray-dark px-20 pb-10'>
                     <li className='text-black dark:text-white font-mono text-xs'>
                         Collaborative project working with team members from diverse professional and technical backgrounds to 
